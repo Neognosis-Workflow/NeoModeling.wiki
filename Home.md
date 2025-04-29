@@ -30,7 +30,8 @@ The array modifier uses the fit to curve mode by default and the curve modifier 
 
 One done the curves pivot will also be moved to the meshes, removing finicky work needed to properly align the pivots for the deformation.
 
-# Setup Normal Auto Smooth
+# Setup Normal Auto Smooth (<= Blender 4.0)
+
 UI Path: `Object Mode (Object) -> (Neognosis) Helpers -> Setup Normal Auto Smooth`
 
 Applies smooth shading to the selected objects and then enables auto-smooth and sets the angle threshold to 180.
